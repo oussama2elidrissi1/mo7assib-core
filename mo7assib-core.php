@@ -17,6 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+
 define( 'MO7ASSIB_CORE_VERSION', '2.0.0' );
 define( 'MO7ASSIB_CORE_FILE', __FILE__ );
 define( 'MO7ASSIB_CORE_PATH', plugin_dir_path( __FILE__ ) );
